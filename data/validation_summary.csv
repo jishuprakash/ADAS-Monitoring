@@ -1,0 +1,5 @@
+metric,value
+overall_pass,True
+mean_false_positive_rate,0.0
+mean_detection_accuracy,0.988
+generated_at,2026-05-26T06:45:27.113596+00:00

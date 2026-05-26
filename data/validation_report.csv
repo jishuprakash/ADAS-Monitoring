@@ -1,0 +1,10 @@
+scenario,run_id,passed,false_positive_rate,detection_accuracy,fusion_mae_m,raw_mae_m,alerts_fcw,alerts_ldw,alerts_bsd,alerts_eba,expected_fcw,expected_ldw,notes
+highway,1,True,0.0,1.0,0.4384,0.5865,0,0,211,0,False,False,OK
+highway,2,True,0.0,1.0,0.4959,0.627,0,0,211,0,False,False,OK
+highway,3,True,0.0,1.0,0.4349,0.5661,0,0,191,0,False,False,OK
+city,1,True,0.0,0.968,0.4017,0.67,242,0,177,0,True,False,OK
+city,2,True,0.0,0.968,0.3673,0.6352,242,0,182,0,True,False,OK
+city,3,True,0.0,0.956,0.4425,0.6568,239,0,183,0,True,False,OK
+parking,1,True,0.0,1.0,0.2419,0.6788,0,189,137,0,False,True,OK
+parking,2,True,0.0,1.0,0.2295,0.6211,0,192,140,0,False,True,OK
+parking,3,True,0.0,1.0,0.2594,0.6452,0,192,138,0,False,True,OK
